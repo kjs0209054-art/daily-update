@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04 16:29 KST",
-  "count": 14,
+  "updated": "2026-12-05 05:17 KST",
+  "count": 15,
   "contests": [
     {
       "ix": "112565",
@@ -53,6 +53,15 @@
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
       "dday": "D-7",
       "days_left": 7,
+      "is_open": true,
+      "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "112732",
+      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
+      "dday": "D-9",
+      "days_left": 9,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
