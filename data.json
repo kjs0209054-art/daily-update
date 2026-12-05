@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 14:58 KST",
+  "updated": "2026-12-06 00:25 KST",
   "count": 15,
   "contests": [
     {
@@ -57,18 +57,18 @@
       "category": "웹/모바일/IT"
     },
     {
-      "ix": "112732",
-      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
+      "ix": "112343",
+      "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
       "dday": "D-8",
       "days_left": 8,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
     {
-      "ix": "112343",
-      "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
+      "ix": "112732",
+      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
       "dday": "D-8",
       "days_left": 8,
       "is_open": true,
