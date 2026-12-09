@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-09 12:12 KST",
-  "count": 14,
+  "updated": "2026-12-10 04:56 KST",
+  "count": 12,
   "contests": [
-    {
-      "ix": "112601",
-      "title": "2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
-      "dday": "D-0",
-      "days_left": 0,
-      "is_open": true,
-      "category": "웹/모바일/IT"
-    },
-    {
-      "ix": "112549",
-      "title": "대구광역시 남구 AI 행정혁신 경진대회",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112549",
-      "dday": "D-0",
-      "days_left": 0,
-      "is_open": true,
-      "category": "웹/모바일/IT"
-    },
     {
       "ix": "112568",
       "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
