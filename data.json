@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 14:04 KST",
-  "count": 12,
+  "updated": "2026-12-13 06:32 KST",
+  "count": 13,
   "contests": [
     {
       "ix": "112343",
@@ -73,6 +73,15 @@
       "days_left": 19,
       "is_open": true,
       "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "112818",
+      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
+      "dday": "D-19",
+      "days_left": 19,
+      "is_open": true,
+      "category": "게임/소프트웨어"
     },
     {
       "ix": "112589",
