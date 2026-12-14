@@ -1,31 +1,13 @@
 {
-  "updated": "2026-12-13 20:39 KST",
-  "count": 13,
+  "updated": "2026-12-14 12:12 KST",
+  "count": 11,
   "contests": [
-    {
-      "ix": "112343",
-      "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
-      "dday": "D-0",
-      "days_left": 0,
-      "is_open": true,
-      "category": "웹/모바일/IT"
-    },
-    {
-      "ix": "112732",
-      "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
-      "dday": "D-0",
-      "days_left": 0,
-      "is_open": true,
-      "category": "웹/모바일/IT"
-    },
     {
       "ix": "112815",
       "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112815",
-      "dday": "D-7",
-      "days_left": 7,
+      "dday": "D-6",
+      "days_left": 6,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
@@ -33,8 +15,8 @@
       "ix": "112285",
       "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
-      "dday": "D-7",
-      "days_left": 7,
+      "dday": "D-6",
+      "days_left": 6,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
@@ -42,8 +24,8 @@
       "ix": "112810",
       "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112810",
-      "dday": "D-7",
-      "days_left": 7,
+      "dday": "D-6",
+      "days_left": 6,
       "is_open": true,
       "category": "게임/소프트웨어"
     },
@@ -51,8 +33,8 @@
       "ix": "112277",
       "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
-      "dday": "D-7",
-      "days_left": 7,
+      "dday": "D-6",
+      "days_left": 6,
       "is_open": true,
       "category": "게임/소프트웨어"
     },
@@ -60,8 +42,8 @@
       "ix": "112682",
       "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
-      "dday": "D-16",
-      "days_left": 16,
+      "dday": "D-15",
+      "days_left": 15,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
@@ -69,8 +51,8 @@
       "ix": "111800",
       "title": "2026 AI 플레이 콘텐츠 제작 공모전",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "dday": "D-18",
-      "days_left": 18,
+      "dday": "D-17",
+      "days_left": 17,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
@@ -78,8 +60,8 @@
       "ix": "112818",
       "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112818",
-      "dday": "D-18",
-      "days_left": 18,
+      "dday": "D-17",
+      "days_left": 17,
       "is_open": true,
       "category": "게임/소프트웨어"
     },
@@ -87,8 +69,8 @@
       "ix": "112589",
       "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
-      "dday": "D-23",
-      "days_left": 23,
+      "dday": "D-22",
+      "days_left": 22,
       "is_open": true,
       "category": "웹/모바일/IT, 게임/소프트웨어"
     },
@@ -96,8 +78,8 @@
       "ix": "110179",
       "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
-      "dday": "D-33",
-      "days_left": 33,
+      "dday": "D-32",
+      "days_left": 32,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
@@ -105,8 +87,8 @@
       "ix": "112714",
       "title": "한국인공지능올림피아드 (KOAI) 2027",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
-      "dday": "D-42",
-      "days_left": 42,
+      "dday": "D-41",
+      "days_left": 41,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
@@ -114,8 +96,8 @@
       "ix": "112650",
       "title": "2027 레드버튼 보드게임 공모전",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112650",
-      "dday": "D-77",
-      "days_left": 77,
+      "dday": "D-76",
+      "days_left": 76,
       "is_open": true,
       "category": "게임/소프트웨어"
     }
