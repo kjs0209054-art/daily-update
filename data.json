@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 13:38 KST",
-  "count": 11,
+  "updated": "2026-12-17 21:21 KST",
+  "count": 14,
   "contests": [
     {
       "ix": "112815",
@@ -48,6 +48,15 @@
       "category": "웹/모바일/IT"
     },
     {
+      "ix": "112588",
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "dday": "D-14",
+      "days_left": 14,
+      "is_open": true,
+      "category": "웹/모바일/IT, 게임/소프트웨어"
+    },
+    {
       "ix": "111800",
       "title": "2026 AI 플레이 콘텐츠 제작 공모전",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
@@ -73,6 +82,24 @@
       "days_left": 19,
       "is_open": true,
       "category": "웹/모바일/IT, 게임/소프트웨어"
+    },
+    {
+      "ix": "112961",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)신규",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "dday": "D-22",
+      "days_left": 22,
+      "is_open": true,
+      "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "112974",
+      "title": "GenRank.com 개발·영상 공모전 2027신규",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
+      "dday": "D-25",
+      "days_left": 25,
+      "is_open": true,
+      "category": "게임/소프트웨어"
     },
     {
       "ix": "110179",
