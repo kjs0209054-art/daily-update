@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 12:54 KST",
-  "count": 14,
+  "updated": "2026-12-18 20:58 KST",
+  "count": 15,
   "contests": [
     {
       "ix": "112815",
@@ -85,7 +85,7 @@
     },
     {
       "ix": "112961",
-      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)신규",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
       "dday": "D-21",
       "days_left": 21,
@@ -94,7 +94,7 @@
     },
     {
       "ix": "112974",
-      "title": "GenRank.com 개발·영상 공모전 2027신규",
+      "title": "GenRank.com 개발·영상 공모전 2027",
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "dday": "D-24",
       "days_left": 24,
@@ -118,6 +118,15 @@
       "days_left": 37,
       "is_open": true,
       "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "112947",
+      "title": "제3회 컴투스 글로벌 게임개발 공모전",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
+      "dday": "D-69",
+      "days_left": 69,
+      "is_open": true,
+      "category": "게임/소프트웨어"
     },
     {
       "ix": "112650",
