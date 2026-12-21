@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21 12:55 KST",
-  "count": 12,
+  "updated": "2026-12-21 23:12 KST",
+  "count": 13,
   "contests": [
     {
       "ix": "112682",
@@ -71,6 +71,15 @@
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "dday": "D-25",
       "days_left": 25,
+      "is_open": true,
+      "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "113011",
+      "title": "대성 AI영상광고 공모전",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
+      "dday": "D-27",
+      "days_left": 27,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
