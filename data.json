@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 13:45 KST",
-  "count": 14,
+  "updated": "2026-12-23 22:04 KST",
+  "count": 15,
   "contests": [
     {
       "ix": "112810",
@@ -62,6 +62,15 @@
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
       "dday": "D-16",
       "days_left": 16,
+      "is_open": true,
+      "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "113058",
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
+      "dday": "D-19",
+      "days_left": 19,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
