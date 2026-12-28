@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28 13:45 KST",
-  "count": 14,
+  "updated": "2026-12-29 00:34 KST",
+  "count": 15,
   "contests": [
     {
       "ix": "112682",
@@ -28,6 +28,15 @@
       "days_left": 3,
       "is_open": true,
       "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "113113",
+      "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)신규",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=113113",
+      "dday": "D-3",
+      "days_left": 3,
+      "is_open": true,
+      "category": "게임/소프트웨어"
     },
     {
       "ix": "112818",
