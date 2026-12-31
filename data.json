@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31 13:58 KST",
-  "count": 14,
+  "updated": "2026-12-31 22:52 KST",
+  "count": 15,
   "contests": [
     {
       "ix": "112588",
@@ -98,6 +98,15 @@
       "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113010",
       "dday": "D-20",
       "days_left": 20,
+      "is_open": true,
+      "category": "웹/모바일/IT"
+    },
+    {
+      "ix": "113148",
+      "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113148",
+      "dday": "D-22",
+      "days_left": 22,
       "is_open": true,
       "category": "웹/모바일/IT"
     },
